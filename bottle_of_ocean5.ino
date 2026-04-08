@@ -5,7 +5,7 @@
 #include "time_sync.h"
 #include "wifi_provisioning.h"
 
-// 水流体仿真模式
+// 水流体仿真模式。
 static sim_mode_t g_boot_mode = SIM_MODE_WATER;
 
 // 睡眠管理配置
